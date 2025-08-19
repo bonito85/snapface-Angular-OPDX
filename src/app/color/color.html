@@ -1,0 +1,17 @@
+<!--Utilisation de l'ajout de couleur-->
+
+<h1>Liste des couleur</h1>
+<div class="color-card">
+    <h2> {{ title }} </h2>
+        <p> {{description}} </p>
+        <p> Créé le {{ cretaedAt }}</p>
+        <ul *ngFor="let c of colors">
+            {{ c }}
+        </ul>
+</div>
+<h3>Ajouter une couleur</h3>
+<input type="text" placeholder="Saisir une couleur" [(ngModel)]="newColor">
+<button (click)="onAddColor()">Ajouter</button>
+<ul>
+    <li *ngFor="let color of colors">{{ color }}</li>
+</ul>

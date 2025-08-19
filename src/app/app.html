@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>snapface</title>
+</head>
+<body>
+  <h1>Hello tout le monde</h1>
+  <h3>Choisir une couleur qui te correspond : </h3>
+  <input type="text" placeholder="Saisir une couleur">
+  <button type="submit" style="width: 60px; height: fit-content;">Valider</button>
+  <ul>
+    <li>Vert</li>
+    <li>Rouge</li>
+    <li>Bleu</li>
+    <li>Noir</li>
+  </ul>
+  <h1>Affichage d'une image dans le face Snap</h1>
+  <img style="width: 30%; height: auto; position: relative;" alt="Image d'une fleure" src="https://www.atelierlavarenne.com/wp-content/uploads/2023/02/2_rose-simple-1024x1024.jpg" >
+  <app-face-snap [faceSnap]="mySnap"></app-face-snap>
+  <app-face-snap [faceSnap]="firstSnap"></app-face-snap>
+  <app-color></app-color>
+
+
+</body>
+</html>
